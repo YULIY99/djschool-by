@@ -51,27 +51,8 @@ footer { position: relative; padding: 0 24px 34px; color: rgba(255,255,255,.25);
 .vd-badges a { display: inline-block; border-radius: 12px; transition: transform .2s; }
 .vd-badges a:hover { transform: translateY(-2px); }
 .vd-badges img { display: block; height: 52px; width: auto; }
-.phone {
-  position: relative;
-  width: 100%;
-  padding: 9px;
-  border-radius: 34px;
-  background: linear-gradient(150deg, #2a3946 0%, #0d151d 30%, #070b10 70%, #1f2c37 100%);
-  box-shadow: 0 0 0 1px rgba(255,255,255,0.09), inset 0 1px 0 1px rgba(255,255,255,0.06), 0 48px 120px -32px rgba(30,159,214,0.45), 0 24px 64px -24px rgba(0,0,0,0.9);
-}
-.phone::before {
-  content: "";
-  position: absolute;
-  top: 15px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 30%;
-  height: 14px;
-  border-radius: 999px;
-  background: #000;
-  z-index: 2;
-}
-.phone img { display: block; width: 100%; height: auto; border-radius: 27px; background: #05080e; }
+.phone-clean { width: 100%; }
+.phone-clean img { display: block; width: 100%; height: auto; clip-path: inset(0 .84% 0 .84%); }
 @media (max-width: 620px) { .vd { grid-template-columns: 1fr; } .vd-phone { width: 200px; margin: 0 auto; } }
 </style>
 </head>
@@ -146,7 +127,7 @@ footer { position: relative; padding: 0 24px 34px; color: rgba(255,255,255,.25);
           <a href="https://play.google.com/store/apps/details?id=com.vibedeck.player&amp;referrer=utm_source%3Ddjschool.by%26utm_medium%3Dwebsite%26utm_campaign%3Dkursy-didzheya-minsk" target="_blank" rel="noopener" aria-label="Скачать VibeDeck в Google Play"><img src="/assets/badges/google-play-en.svg" alt="Get it on Google Play" width="175" height="52"></a>
         </div>
       </div>
-      <div class="phone vd-phone"><img src="/assets/vibedeck-offline-music-player-iphone-now-playing-800.webp" alt="VibeDeck на iPhone: питч, BPM и волна трека" width="800" height="1734" loading="lazy"></div>
+      <div class="phone-clean vd-phone"><picture><source type="image/avif" srcset="/assets/vibedeck-iphone-now-playing-apple-720.avif"><source type="image/webp" srcset="/assets/vibedeck-iphone-now-playing-apple-720.webp"><img src="/assets/vibedeck-iphone-now-playing-apple-720.webp" alt="VibeDeck Player: офлайн-плеер с питчем, BPM и волной трека" width="720" height="1487" loading="lazy" decoding="async"></picture></div>
     </section>
     <div class="cta-card">
       <h2>Домен для вашей DJ-школы</h2>

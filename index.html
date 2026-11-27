@@ -337,27 +337,15 @@ footer {
   padding-bottom: 12px;
 }
 
-.phone {
-  position: relative;
+.phone-clean {
   width: min(100%, 300px);
-  padding: 9px;
-  border-radius: 52px;
-  background: linear-gradient(150deg, #2a3946 0%, #0d151d 30%, #070b10 70%, #1f2c37 100%);
-  box-shadow: 0 0 0 1px rgba(255,255,255,0.09), inset 0 1px 0 1px rgba(255,255,255,0.06), 0 48px 120px -32px rgba(30,159,214,0.45), 0 24px 64px -24px rgba(0,0,0,0.9);
 }
-.phone::before {
-  content: "";
-  position: absolute;
-  top: 21px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 30%;
-  height: 22px;
-  border-radius: 999px;
-  background: #000;
-  z-index: 2;
+.phone-clean img {
+  display: block;
+  width: 100%;
+  height: auto;
+  clip-path: inset(0 .84% 0 .84%);
 }
-.phone img { display: block; width: 100%; height: auto; border-radius: 43px; background: #05080e; }
 
 .vibedeck-link {
   display: inline-flex;
@@ -425,7 +413,7 @@ footer {
   .seo-grid { grid-template-columns: 1fr; }
   .seo-content { margin-top: 48px; }
   .vibedeck-card { padding: 22px 20px; }
-  .phone { width: min(100%, 260px); }
+  .phone-clean { width: min(100%, 260px); }
   .vibedeck-card h2 { font-size: 20px; }
   .store-badge img { height: 52px; }
 }
@@ -470,7 +458,7 @@ footer {
   <section class="vibedeck-card" aria-labelledby="vibedeck-title">
     <div class="vibedeck-tag">Для диджеев</div>
     <h2 id="vibedeck-title">VibeDeck Player — плеер с DJ-инструментами</h2>
-    <p>Слушайте свою музыку без интернета: FLAC, WAV и MP3 прямо с телефона. Питч до ±8 полутонов, BPM, волна трека и эквалайзер. На iPhone — разделение трека на вокал и минус, сэмплер и студия для ремиксов. Без рекламы и регистрации, для iPhone, iPad и Android.</p>
+    <p>Слушайте свою музыку без интернета: FLAC, WAV и MP3 прямо с телефона. Смена тональности до ±12 полутонов, 432 Hz, BPM, волна трека, эквалайзер, разделение на вокал и минус, сэмплер и студия. Без рекламы и регистрации, для iPhone, iPad и Android.</p>
     <div class="vibedeck-store-links" aria-label="Скачать VibeDeck">
       <a class="store-badge" href="https://apps.apple.com/app/vibedeck-player/id6784724920?pt=129091862&amp;ct=djschool&amp;mt=8" target="_blank" rel="noopener" aria-label="Скачать VibeDeck в App Store для iPhone и iPad">
         <img src="assets/badges/app-store-en.svg" alt="Download on the App Store" width="168" height="56">
@@ -479,9 +467,14 @@ footer {
         <img src="assets/badges/google-play-en.svg" alt="Get it on Google Play" width="188" height="56">
       </a>
     </div>
+    <div><a class="vibedeck-link" href="https://vibedeckplayer.app/ru/" target="_blank" rel="noopener">Подробнее на vibedeckplayer.app →</a></div>
     <div class="vibedeck-visuals" aria-label="Скриншот VibeDeck">
-      <div class="phone">
-        <img src="assets/vibedeck-offline-music-player-iphone-now-playing-800.webp" alt="VibeDeck на iPhone: играет Hot Since 82 — Life's Too Short, питч и волна трека" width="800" height="1734" loading="lazy">
+      <div class="phone-clean">
+        <picture>
+          <source type="image/avif" srcset="assets/vibedeck-iphone-now-playing-apple-720.avif">
+          <source type="image/webp" srcset="assets/vibedeck-iphone-now-playing-apple-720.webp">
+          <img src="assets/vibedeck-iphone-now-playing-apple-720.webp" alt="VibeDeck Player: офлайн-плеер для диджеев с контролем питча, волны и очереди" width="720" height="1487" loading="lazy" decoding="async">
+        </picture>
       </div>
     </div>
   </section>
